@@ -62,7 +62,7 @@ function createInsert() {
         feature_group: 15,
         code: moveCursorEOL
     });
-    const keyToBOL = KeyboardUtils.platform === "Windows" ? "<Ctrl-f>" : "<Ctrl-a>";
+    const keyToBOL = "<Ctrl-f>";
     self.mappings.add(KeyboardUtils.encodeKeystroke(keyToBOL), {
         annotation: "Move the cursor to the beginning of the line",
         feature_group: 15,
